@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    padding:0;
+    margin:0;
+}
+#wall{
+    position:absolute;
+    background-image: url(images/wall.png);
+    width:100%;
+    height:35vh;
+    top:0;
+}
+
+#door{
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 180px;
+    background-image: url(images/door.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#floor{
+    background-image: url(images/floor.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width:100%;
+    height: 65vh;
+    bottom:0px;
+}
+
+.table{
+    position:absolute;
+    background-image: url(images/table.png);
+    background-repeat: no-repeat;
+    width:200px;
+    height:120px;
+    background-size: contain;
+}
+
+.table1{
+    right: 8%;
+    top: 8%;
+}
+
+.table2{
+    left: 8%;
+    top: 8%;
+}
+
+.counter{
+    position:absolute;
+    background:repeating-linear-gradient(90deg, #a0522d 0 60px, #8B4513 60px 66px);
+    width: 100%;
+    height: 150px;
+    bottom: 0;
+    box-shadow: 0px -5px 10px rgba(25, 15, 15, 0.5);
+    border-top: 3vh solid #deb887;
+}
+
